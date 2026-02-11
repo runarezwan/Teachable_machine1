@@ -5,7 +5,7 @@ To create an effective README for your Teachable Machine project, I have structu
 Since I cannot see the specific classes (labels) inside your model `r_DzjcUqk` (e.g., whether it detects "Cats vs Dogs" or "Mask vs No Mask"), **be sure to fill in the bracketed information `[...]` below.**
 
 ---
-
+fdh
 # [Project Name] - Teachable Machine Model
 
 This repository contains a custom machine learning model trained using **Google Teachable Machine**. The model is designed to recognize and classify [insert what it detects, e.g., hand gestures / objects / poses] via a webcam.
